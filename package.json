@@ -1,0 +1,16 @@
+{
+  "name": "com.cayaware.color_presets_window",
+  "version": "1.0.1",
+  "displayName": "Color Presets Window",
+  "description": "A lightweight Unity 6 Editor Window for browsing, searching, sorting, and copying all 157 static `UnityEngine.Color` presets.",
+  "unity": "6000.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zurfer/com.cayaware.color_presets_window.git"
+  },
+  "author": {
+    "name": "Cayaware Games",
+    "email": "cayaware@gmail.com",
+    "url": "https://github.com/zurfer"
+  }
+}
