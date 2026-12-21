@@ -43,3 +43,6 @@ All other product names and trademarks are the property of their respective owne
 ## Requirements
 
 - **Unity 6** (`6000.0+`)
+
+## License
+- **MIT**
