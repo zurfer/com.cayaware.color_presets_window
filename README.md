@@ -10,6 +10,10 @@ A lightweight Unity 6 Editor Window built with **UI Toolkit** (`MultiColumnListV
 - **One-Click Copy**: Copy `Color.<name>` (with automatic `new Color(...)` fallback for internal presets like `yellowNice`), `#RRGGBBAA` hex codes, or `new Color(...)` constructors directly to the clipboard.
 - **Zero Dependencies**: Single self-contained `#if UNITY_EDITOR` script using native Unity 6 UI Toolkit APIs.
 
+## Preview
+
+![window.png](./Images/window.png)
+
 ## Installation
 
 - **`Package Manager > Install package from git URL.. >`** [`https://github.com/zurfer/com.cayaware.color_presets_window.git`](https://github.com/zurfer/com.cayaware.color_presets_window.git)

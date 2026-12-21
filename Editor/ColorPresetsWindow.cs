@@ -323,6 +323,7 @@ namespace Cayaware.ColorPresetsWindow.EditorTools
             // 3. Bottom Inspector / Status Footer
             var footer = new VisualElement();
             footer.style.flexDirection = FlexDirection.Row;
+            footer.style.minHeight = 25f;            
             footer.style.alignItems = Align.Center;
             footer.style.paddingLeft = 8f;
             footer.style.paddingRight = 8f;
