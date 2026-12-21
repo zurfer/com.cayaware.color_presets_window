@@ -1,6 +1,6 @@
-# Unity 6 Color Presets Table
+# Color Presets Table
 
-A lightweight Unity 6 Editor Window built with **UI Toolkit** (`MultiColumnListView`) for browsing, searching, sorting, and copying all 157 static `UnityEngine.Color` presets.
+A lightweight Editor Window built with **UI Toolkit** (`MultiColumnListView`) for browsing, searching, sorting, and copying all 157 static `UnityEngine.Color` presets.
 
 ## Features
 
@@ -29,6 +29,16 @@ Open the window from the Unity Editor top menu:
 - **Column headers**: Click any column header to sort ascending/descending; use **Reset Sort** to restore alphabetical order.
 - **Row selection**: Click any row to inspect full C# code snippets in the bottom detail bar.
 - **`C#` / `Hex` buttons & Right-click menu**: Copy formatted color values to your clipboard.
+
+## Trademarks & Non-Affiliation
+
+This project is an independent tool and is **not affiliated with, endorsed by, or sponsored by Unity Technologies or its subsidiaries**.
+
+“Unity,” the Unity logo, and all related names, logos, product and service names, designs, and slogans are trademarks or registered trademarks of Unity Technologies or its subsidiaries in the United States and/or other jurisdictions.
+
+The word “Unity” is used in this project only descriptively, to identify compatibility with the Unity engine. It is not used as the name of this project and does not imply endorsement or affiliation. This project does not use the Unity logo.
+
+All other product names and trademarks are the property of their respective owners.
 
 ## Requirements
 
